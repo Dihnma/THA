@@ -1,0 +1,17 @@
+me = [
+    'hannah',
+    'murder for a jar of red rum',
+    'mom',
+    'seagull',
+    'tomato',
+    'no lemon, no melon',
+    'some men interpret nine memos',
+    'madam'
+]
+print(me)
+for word in me:
+    rev = word[::-1]
+    if word == rev:
+        print(f"'{word}' is a palindrome")
+    else:
+        print(f"'{word}' is not a palindrome")
